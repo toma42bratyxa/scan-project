@@ -1,0 +1,50 @@
+.footer {
+    background: #029491; 
+    padding: 25px 0;
+    color: white;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.footer-logo {
+    width: 140px; 
+    height: auto;
+    display: block;
+}
+
+.footer-info {
+    text-align: right;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.footer-info p {
+    margin: 2px 0;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.footer-logo-white {
+    width: 140px;
+    height: auto;
+    /* Усиленная комбинация фильтров для удаления фона */
+    filter: brightness(0) invert(1); 
+    opacity: 0.9; /* Немного прозрачности, чтобы не "резало" глаз */
+}
+
+.footer-logo-container {
+    overflow: hidden;
+    background: none !important;
+}

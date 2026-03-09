@@ -1,0 +1,340 @@
+/* --- СТИЛИ ДЛЯ ПК (БАЗОВЫЕ) --- */
+.main-page {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 60px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* СЕКЦИЯ HERO */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.hero-text h1 {
+    font-weight: 900;
+    font-size: 60px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    max-width: 740px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 50px;
+    max-width: 540px;
+}
+
+.request-data-btn {
+    background: #5970FF;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.request-data-btn:hover {
+    background: #4659cc;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* ПОЧЕМУ ИМЕННО МЫ (КАРУСЕЛЬ) */
+.why-us {
+    margin: 80px 0;
+}
+
+.why-us h2 {
+    font-weight: 900;
+    font-size: 45px;
+    text-transform: uppercase;
+    margin-bottom: 70px;
+}
+
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.carousel {
+    display: flex;
+    gap: 30px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    padding: 10px;
+    flex: 1;
+}
+
+.carousel-item {
+    flex: 0 0 400px;
+    height: 225px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.carousel-item img {
+    width: 64px; 
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.carousel-item p {
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.arrow-btn {
+    background: none;
+    border: none;
+    font-size: 60px;
+    color: #D9D9D9;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.arrow-btn:hover {
+    color: #029491;
+}
+
+.carousel::-webkit-scrollbar { display: none; }
+.carousel { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* СЕКЦИЯ ТАРИФОВ */
+.tariffs-section {
+    margin: 80px 0;
+    padding: 0; 
+}
+
+.tariffs-section h2 {
+    font-weight: 900;
+    font-size: 45px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    text-align: left;
+}
+
+.tariffs-grid {
+    display: flex;
+    flex-direction: row; /* На ПК в ряд */
+    gap: 37px;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 100%;
+}
+
+.tariff-card {
+    flex: 1;
+    background: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid transparent;
+    min-width: 300px;
+}
+
+.tariff-card.beginner { border: 2px solid #FFB64F; }
+
+.tariff-header {
+    padding: 30px;
+    height: 130px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 1;
+}
+
+.beginner .tariff-header { background-color: #FFB64F; }
+.pro .tariff-header { background-color: #7CE3E1; }
+.business .tariff-header { background-color: #000; color: #fff; }
+
+.tariff-header h3 { font-size: 30px; margin: 0 0 5px 0; font-weight: 500; }
+.tariff-header p { font-size: 18px; margin: 0; }
+
+.tariff-icon {
+    position: absolute absolute;
+    top: 15px;
+    right: 15px;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    z-index: 2;
+}
+
+.tariff-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.current-badge {
+    align-self: flex-end;
+    background: #3BA5ED;
+    color: white;
+    border-radius: 10px;
+    padding: 3px 12px;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price span {
+    font-size: 18px;
+    text-decoration: line-through;
+    color: #949494;
+    font-weight: normal;
+}
+
+.tariff-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 30px 0;
+    flex-grow: 1;
+}
+
+.tariff-content li {
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.tariff-content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #8AC540;
+    font-weight: bold;
+}
+
+.more-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #5970FF;
+    color: white;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.beginner .more-btn { background: #D2D2D2; color: #000; }
+
+.main-illustration {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 60px 0;
+}
+
+.main-illustration img {
+    max-width: 90%;
+    height: auto;
+}
+
+/* --- АДАПТИВ (МОБИЛЬНАЯ ВЕРСИЯ) --- */
+@media (max-width: 768px) {
+    .main-page {
+        padding: 0 20px;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        text-align: left;
+        padding: 30px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+        max-width: 100%;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .request-data-btn {
+        width: 100%;
+        padding: 18px;
+        font-size: 18px;
+    }
+
+    .hero-img {
+        margin-top: 40px;
+        max-width: 100%;
+    }
+
+    .why-us h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .carousel-item {
+        flex: 0 0 280px;
+        height: auto;
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    .tariffs-section h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .tariffs-grid {
+        flex-direction: column; /* Карточки в стопку на мобиле */
+        gap: 20px;
+        align-items: center;
+    }
+
+    .tariff-card {
+        width: 100%;
+        max-width: 335px;
+        min-width: unset;
+    }
+
+    .tariff-header {
+        padding: 20px;
+        height: 110px;
+    }
+
+    .tariff-header h3 { font-size: 24px; }
+    .tariff-header p { font-size: 16px; }
+    .tariff-icon { width: 60px; height: 60px; }
+
+    .tariff-content { padding: 20px; }
+    .price { font-size: 26px; }
+}

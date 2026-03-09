@@ -1,0 +1,297 @@
+/* Общие стили страницы логина */
+.login-page {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.login-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.login-info h1 {
+    font-size: 40px;
+    line-height: 48px;
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+
+.login-img {
+    width: 100%;
+    max-width: 440px;
+}
+
+
+/* Позиционирование формы и замочка */
+.login-form-wrapper {
+    position: relative;
+    padding-top: 40px;
+}
+
+
+.lock-img {
+    position: absolute;
+    width: 65px;
+    height: auto;
+    top: -8px; 
+    left: -50px; 
+    z-index: 10;
+}
+
+
+/* Белая карточка формы (как на макете) */
+.form-box {
+    background: #FFFFFF;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15); 
+    border-radius: 10px; 
+    padding: 25px;
+    width: 430px;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* Вкладки "Войти / Зарегистрироваться" */
+.tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid rgba(2, 148, 145, 0.1);
+}
+
+
+.tab {
+    background: none;
+    border: none;
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #949494; 
+    cursor: pointer;
+    position: relative;
+}
+
+
+.tab.active {
+    color: #029491; 
+}
+
+
+.tab.active::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #029491;
+}
+
+
+/* Поля ввода */
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #949494;
+    font-size: 14px;
+}
+
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C7C7C7;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+
+/* Большая синяя кнопка "Войти" */
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background: #5970FF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 22px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+.restore-pass {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #5970FF;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+
+/* --- НОВЫЕ СТИЛИ ДЛЯ СОЦСЕТЕЙ (ИСПРАВЛЕНО) --- */
+.social-login {
+    margin-top: 30px;
+    text-align: left; 
+}
+
+
+/* Контейнер для вкладок */
+.tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+
+.tab {
+    flex: 1; 
+    text-align: center;
+    padding-bottom: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #949494; 
+    border-bottom: 2px solid #D9D9D9; 
+    transition: all 0.3s ease;
+}
+
+
+/* Стиль для активной вкладки */
+.tab.active {
+    color: #029491; 
+    border-bottom: 2px solid #029491; 
+    font-weight: 500;
+}
+
+
+/* --- СОЦСЕТИ (БЕЗ ОБВОДОК) --- */
+.social-login p {
+    font-size: 14px;
+    color: #949494;
+    margin-bottom: 15px;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+
+.social-icons button {
+    background: none;
+    border: none; /* УБИРАЕМ ОБВОДКУ ПОЛНОСТЬЮ */
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+
+.social-icons img {
+    width: 90px;
+    height: auto;
+}
+
+
+.login-info h1 {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 900; 
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0.02em;
+    color: #000000;
+    max-width: 700px;
+    margin-bottom: 40px;
+    text-transform: uppercase; 
+}
+
+
+.register-stub {
+    padding: 40px 0;
+    text-align: center;
+    color: #949494;
+    font-size: 18px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Состояние ошибки для инпута */
+.input-group input.input-error {
+    border: 1px solid #FF5C5C;
+    color: #FF5C5C;
+    box-shadow: 0px 0px 5px rgba(255, 92, 92, 0.2);
+    margin-bottom: 5px; 
+}
+
+
+/* Текст ошибки под инпутом */
+.error-message {
+    display: block;
+    color: #FF5C5C;
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* Стили для неактивной кнопки (из ТЗ) */
+.login-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #5970FF; 
+}
+
+
+@media (max-width: 768px) {
+    .login-form-wrapper {
+        width: 100%;
+        max-width: 375px;
+        padding-top: 0;
+    }
+
+    .form-box {
+        width: 100%;
+        padding: 25px 15px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Позиционируем замок по центру сверху на мобилке */
+    .lock-img {
+        top: -55px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 75px;
+    }
+
+    .tabs {
+        margin-bottom: 30px;
+    }
+
+    .tab {
+        font-size: 14px;
+    }
+
+    .login-button {
+        height: 60px;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .social-icons img {
+        width: 80px; 
+    }
+}

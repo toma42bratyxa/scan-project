@@ -1,0 +1,321 @@
+/* --- СТИЛИ ДЛЯ ПК (БАЗОВЫЕ) --- */
+
+/* Новые обертки для управления видимостью лимитов */
+.mobile-limits-wrapper {
+    display: none; /* Скрыто на ПК */
+}
+
+.desktop-limits-wrapper {
+    display: block; /* Видно на ПК */
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 60px;
+    background: #fff;
+    max-width: 1440px;
+    margin: 0 auto;
+    position: relative; 
+    height: 93px;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 141px;
+    height: auto;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 10;
+}
+
+/* Контейнер навигации на ПК */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.nav-menu a:hover {
+    color: #029491;
+}
+
+.auth-block {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 10;
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.register-link {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #000;
+    opacity: 0.4;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.register-link:hover {
+    opacity: 1;
+}
+
+.vertical-divider {
+    display: block;
+    width: 2px;
+    height: 26px;
+    background-color: #029491;
+    opacity: 0.6;
+    margin: 0 20px;
+}
+
+.login-link-btn {
+    background: #7CE3E1;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 7px 50px; 
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.login-link-btn:hover {
+    background: #59d0ce;
+}
+
+.header-user-section {
+    display: flex;
+    align-items: center;
+    gap: 120px; 
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.user-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #000000;
+    opacity: 0.7;
+}
+
+.logout-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    color: #000000;
+    opacity: 0.4;
+    cursor: pointer;
+    text-align: right;
+}
+
+.avatar {
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+.burger-menu {
+    display: none;
+}
+
+/* --- АДАПТИВ ДЛЯ МОБИЛОК --- */
+@media (max-width: 768px) {
+    .header-content {
+        padding: 15px 20px;
+        position: relative; 
+        height: 60px; /* Фиксированная высота мобильной шапки */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Управление лимитами на мобилке */
+    .desktop-limits-wrapper {
+        display: none; 
+    }
+
+    .mobile-limits-wrapper {
+        display: block; 
+        margin-left: auto;
+        margin-right: 15px;
+    }
+
+    .header.menu-open .header-content {
+        background: transparent; 
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .header.menu-open .logo {
+        filter: none; 
+        position: relative;
+        left: 0; 
+        top: 0;
+        transform: none;
+        z-index: 1001;
+        width: 141px; 
+    }
+
+    .header.menu-open {
+        background-color: #029491; 
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 93px; 
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+    }
+
+    .burger-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 20px;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    .burger-menu span {
+        display: block;
+        width: 100%;
+        height: 4px;
+        background-color: #029491;
+        transition: 0.3s;
+    }
+
+    .header.menu-open .burger-menu {
+        z-index: 1001;
+    }
+
+    .header.menu-open .burger-menu span {
+        background-color: #fff; 
+    }
+
+    /* Иконка крестика (когда меню активно) */
+    .burger-menu.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .burger-menu.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .burger-menu.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .nav-container {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #029491;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: 0.4s;
+        z-index: 1000;
+    }
+
+    .nav-container.open {
+        display: flex;
+        right: 0;
+    }
+
+    .nav-container.open .nav-menu {
+        position: static;
+        transform: none;
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .nav-menu a {
+        color: #fff;
+        font-size: 20px;
+    }
+
+    .nav-container.open .auth-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px; 
+        width: 100%;
+        margin-top: 40px; 
+        padding: 0 20px;
+    }
+
+    .nav-container.open .register-link {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 20px;
+        opacity: 1;
+    }
+
+    .nav-container.open .login-link-btn {
+        background: #7CE3E1;
+        color: #000;
+        width: 90%;
+        max-width: 335px;
+        height: 60px;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .vertical-divider {
+        display: none;
+    }
+}

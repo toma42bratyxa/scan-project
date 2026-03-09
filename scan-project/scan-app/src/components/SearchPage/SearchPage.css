@@ -1,0 +1,372 @@
+.search-page {
+    padding-top: 60px;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+/* КОНТЕЙНЕР ЗАГОЛОВКА */
+.search-header-content {
+    width: 100%;
+    max-width: 1320px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.search-header-content h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 45px; 
+    line-height: 54px;
+    font-weight: 900; 
+    text-transform: uppercase;
+    letter-spacing: 0.02em; 
+    margin-bottom: 25px;
+    color: #000000;
+    text-align: left;
+    
+    /* ШИРИНА ДЛЯ ПЕРЕНОСА В ДВЕ СТРОКИ*/
+    max-width: 720px; 
+    word-wrap: break-word;
+}
+
+.search-text-block p {
+    font-size: 20px;
+    line-height: 24px;
+    color: #000;
+    text-align: left;
+    max-width: 500px;
+}
+
+/* ГЛАВНЫЙ КОНТЕЙНЕР (ФОРМА + КАРТИНКА) */
+.search-main-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1320px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+    gap: 0;
+}
+
+/* КАРТОЧКА ФОРМЫ */
+.search-form-card {
+    flex: 0 0 872px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1); 
+    border-radius: 10px;
+    padding: 40px 50px; 
+    box-sizing: border-box;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-form {
+    display: flex;
+    gap: 40px;
+}
+
+.form-left, .form-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* СТИЛИ ПОЛЕЙ ВВОДА */
+.input-group {
+    margin-bottom: 30px;
+}
+
+.input-group label {
+    font-size: 18px;
+    font-weight: 600; 
+    margin-bottom: 12px;
+    display: block;
+    color: #000;
+}
+
+.input-group label::after {
+    content: " *";
+    color: #000;
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #C7C7C7;
+    border-radius: 5px;
+    padding: 0 15px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.date-inputs {
+    display: flex;
+    gap: 20px;
+}
+
+/* ЧЕКБОКСЫ */
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.checkbox-group label {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px; 
+    font-weight: 500; 
+    line-height: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    cursor: pointer;
+    color: #000000;
+    margin: 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.checkbox-group label::after {
+    content: ""; 
+}
+
+/* БЛОК КНОПКИ: ПРАВЫЙ НИЖНИЙ УГОЛ КАРТОЧКИ */
+.submit-block {
+    margin-top: auto; 
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+}
+
+.search-btn {
+    width: 100%;
+    max-width: 305px;
+    height: 59px;
+    background: #5970FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-size: 22px;
+    font-weight: 700; /* Bold кнопка */
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-btn:hover:not(:disabled) {
+    background: #4659cc;
+}
+
+.search-btn:disabled {
+    background: #5970FF;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.submit-block p {
+    font-size: 14px;
+    color: #949494;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 305px;
+    text-align: left;
+}
+
+/* ИЛЛЮСТРАЦИЯ (РАКЕТА И ЛИСТЫ) */
+.search-illustration {
+    position: absolute;
+    right: 10px;
+    top: -60px; 
+}
+
+.search-illustration img {
+    width: 440px;
+    height: auto;
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 1250px) {
+    .search-illustration {
+        display: none;
+    }
+    .search-main-container {
+        justify-content: center;
+    }
+    .search-header-content h1 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+}
+
+/* ИЛЛЮСТРАЦИЯ (РАКЕТА И ЛИСТЫ) */
+.search-illustration {
+    position: absolute;
+    right: -10px;
+    top: -120px; 
+    z-index: 1; 
+}
+
+.search-illustration img {
+    width: 440px; 
+    height: auto;
+}
+
+/* Состояние ошибки для инпута */
+.input-group input.error-input {
+    border-color: #FF5959;
+    color: #FF5959;
+    box-shadow: 0px 0px 6px rgba(255, 89, 89, 0.2);
+}
+
+/* Текст ошибки под инпутом */
+.error-message {
+    color: #FF5959;
+    font-size: 14px;
+    margin-top: 4px;
+    text-align: center;
+    display: block;
+}
+
+/* Ошибка для диапазона дат (подсвечивает оба инпута) */
+.date-inputs.error-date-group input {
+    border-color: #FF5959;
+}
+
+/* Общие стили для ошибок */
+.input-error {
+    border-color: #FF5959 !important;
+    color: #FF5959 !important;
+}
+
+.error-text {
+    color: #FF5959;
+    font-size: 14px;
+    margin-top: 4px;
+    display: block;
+    text-align: center;
+}
+
+/* Стили для активной кнопки */
+.search-btn:not(:disabled) {
+    background: #5970FF;
+    cursor: pointer;
+    opacity: 1;
+}
+
+.search-btn:disabled {
+    background: #5970FF;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* --- АДАПТИВНОСТЬ ДЛЯ МОБИЛОК (768px и ниже) --- */
+@media (max-width: 768px) {
+    .search-page {
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+
+    /* Заголовок: уменьшаем шрифт и убираем лишнюю ширину */
+    .search-header-content h1 {
+        font-size: 28px;
+        line-height: 34px;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .search-header-content p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    /* Главный контейнер: убираем absolute и делаем колонку */
+    .search-main-container {
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        padding: 0 15px;
+    }
+
+    /* Карточка формы: растягиваем на всю ширину */
+    .search-form-card {
+        flex: none;
+        width: 100%;
+        padding: 25px 20px;
+        margin-bottom: 20px;
+    }
+
+    /* Форма: колонки превращаются в одну */
+    .search-form {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .input-group label {
+        font-size: 16px;
+    }
+
+    /* Дата на мобилке: один инпут под другим */
+    .date-inputs {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Чекбоксы: уменьшаем шрифт и отступы */
+    .checkbox-group {
+        margin-top: 10px;
+        gap: 12px;
+    }
+
+    .checkbox-group label {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    /* Блок кнопки: центрируем и убираем лишние отступы */
+    .submit-block {
+        align-items: center;
+        padding-top: 30px;
+    }
+
+    .search-btn {
+        max-width: 100%; /* Кнопка на всю ширину */
+        font-size: 20px;
+    }
+
+    .submit-block p {
+        text-align: center;
+    }
+
+    /* ИЛЛЮСТРАЦИЯ: на мобилке она в самом низу под кнопкой */
+    .search-illustration {
+        position: static; 
+        order: 3; 
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .search-illustration img {
+        width: 100%;
+        max-width: 350px; 
+    }
+}
+
+.search-header-content h1 br {
+    display: none;
+}
